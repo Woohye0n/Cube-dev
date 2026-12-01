@@ -1,0 +1,94 @@
+{
+  "num_classes": 3,
+  "name": "msd_liver",
+  "target_spacing": [
+    0.767578125,
+    0.767578125,
+    1.0
+  ],
+  "patch_size": [
+    128,
+    128,
+    128
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_81.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_81.nii.gz",
+      "modality": "ct",
+      "scan": "liver_81"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_10.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_10.nii.gz",
+      "modality": "ct",
+      "scan": "liver_10"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_63.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_63.nii.gz",
+      "modality": "ct",
+      "scan": "liver_63"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_53.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_53.nii.gz",
+      "modality": "ct",
+      "scan": "liver_53"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_64.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_64.nii.gz",
+      "modality": "ct",
+      "scan": "liver_64"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_12.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_12.nii.gz",
+      "modality": "ct",
+      "scan": "liver_12"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_31.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_31.nii.gz",
+      "modality": "ct",
+      "scan": "liver_31"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_101.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_101.nii.gz",
+      "modality": "ct",
+      "scan": "liver_101"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_100.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_100.nii.gz",
+      "modality": "ct",
+      "scan": "liver_100"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_42.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_42.nii.gz",
+      "modality": "ct",
+      "scan": "liver_42"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_27.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_27.nii.gz",
+      "modality": "ct",
+      "scan": "liver_27"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_0.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_0.nii.gz",
+      "modality": "ct",
+      "scan": "liver_0"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/imagesTr/liver_128.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task03_Liver/labelsTr/liver_128.nii.gz",
+      "modality": "ct",
+      "scan": "liver_128"
+    }
+  ]
+}

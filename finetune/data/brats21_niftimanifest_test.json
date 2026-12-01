@@ -1,0 +1,2794 @@
+{
+  "num_classes": 4,
+  "name": "brats21",
+  "target_spacing": null,
+  "patch_size": [
+    128,
+    128,
+    128
+  ],
+  "in_channels": 4,
+  "label_remap": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "4": 3
+  },
+  "metric": "brats_regions",
+  "class_names": [
+    "TC",
+    "WT",
+    "ET"
+  ],
+  "modality_order": [
+    "flair",
+    "t1ce",
+    "t1",
+    "t2"
+  ],
+  "split_source": "VoCo brats21_folds.json",
+  "val_fold": 0,
+  "records": [
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01146/BraTS2021_01146_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01146/BraTS2021_01146_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01146/BraTS2021_01146_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01146/BraTS2021_01146_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01146/BraTS2021_01146_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01146"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01419/BraTS2021_01419_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01419/BraTS2021_01419_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01419/BraTS2021_01419_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01419/BraTS2021_01419_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01419/BraTS2021_01419_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01419"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00483/BraTS2021_00483_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00483/BraTS2021_00483_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00483/BraTS2021_00483_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00483/BraTS2021_00483_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00483/BraTS2021_00483_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00483"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00103/BraTS2021_00103_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00103/BraTS2021_00103_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00103/BraTS2021_00103_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00103/BraTS2021_00103_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00103/BraTS2021_00103_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00103"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00630/BraTS2021_00630_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00630/BraTS2021_00630_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00630/BraTS2021_00630_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00630/BraTS2021_00630_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00630/BraTS2021_00630_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00630"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01224/BraTS2021_01224_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01224/BraTS2021_01224_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01224/BraTS2021_01224_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01224/BraTS2021_01224_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01224/BraTS2021_01224_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01224"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01179/BraTS2021_01179_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01179/BraTS2021_01179_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01179/BraTS2021_01179_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01179/BraTS2021_01179_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01179/BraTS2021_01179_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01179"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01135/BraTS2021_01135_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01135/BraTS2021_01135_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01135/BraTS2021_01135_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01135/BraTS2021_01135_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01135/BraTS2021_01135_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01135"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01318/BraTS2021_01318_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01318/BraTS2021_01318_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01318/BraTS2021_01318_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01318/BraTS2021_01318_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01318/BraTS2021_01318_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01318"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00343/BraTS2021_00343_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00343/BraTS2021_00343_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00343/BraTS2021_00343_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00343/BraTS2021_00343_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00343/BraTS2021_00343_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00343"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01170/BraTS2021_01170_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01170/BraTS2021_01170_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01170/BraTS2021_01170_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01170/BraTS2021_01170_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01170/BraTS2021_01170_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01170"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00549/BraTS2021_00549_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00549/BraTS2021_00549_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00549/BraTS2021_00549_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00549/BraTS2021_00549_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00549/BraTS2021_00549_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00549"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00667/BraTS2021_00667_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00667/BraTS2021_00667_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00667/BraTS2021_00667_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00667/BraTS2021_00667_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00667/BraTS2021_00667_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00667"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01223/BraTS2021_01223_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01223/BraTS2021_01223_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01223/BraTS2021_01223_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01223/BraTS2021_01223_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01223/BraTS2021_01223_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01223"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01302/BraTS2021_01302_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01302/BraTS2021_01302_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01302/BraTS2021_01302_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01302/BraTS2021_01302_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01302/BraTS2021_01302_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01302"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01268/BraTS2021_01268_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01268/BraTS2021_01268_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01268/BraTS2021_01268_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01268/BraTS2021_01268_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01268/BraTS2021_01268_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01268"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01243/BraTS2021_01243_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01243/BraTS2021_01243_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01243/BraTS2021_01243_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01243/BraTS2021_01243_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01243/BraTS2021_01243_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01243"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01001/BraTS2021_01001_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01001/BraTS2021_01001_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01001/BraTS2021_01001_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01001/BraTS2021_01001_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01001/BraTS2021_01001_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01001"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00127/BraTS2021_00127_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00127/BraTS2021_00127_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00127/BraTS2021_00127_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00127/BraTS2021_00127_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00127/BraTS2021_00127_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00127"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01488/BraTS2021_01488_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01488/BraTS2021_01488_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01488/BraTS2021_01488_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01488/BraTS2021_01488_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01488/BraTS2021_01488_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01488"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01071/BraTS2021_01071_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01071/BraTS2021_01071_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01071/BraTS2021_01071_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01071/BraTS2021_01071_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01071/BraTS2021_01071_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01071"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00575/BraTS2021_00575_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00575/BraTS2021_00575_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00575/BraTS2021_00575_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00575/BraTS2021_00575_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00575/BraTS2021_00575_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00575"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01477/BraTS2021_01477_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01477/BraTS2021_01477_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01477/BraTS2021_01477_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01477/BraTS2021_01477_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01477/BraTS2021_01477_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01477"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00820/BraTS2021_00820_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00820/BraTS2021_00820_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00820/BraTS2021_00820_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00820/BraTS2021_00820_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00820/BraTS2021_00820_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00820"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00101/BraTS2021_00101_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00101/BraTS2021_00101_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00101/BraTS2021_00101_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00101/BraTS2021_00101_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00101/BraTS2021_00101_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00101"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01536/BraTS2021_01536_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01536/BraTS2021_01536_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01536/BraTS2021_01536_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01536/BraTS2021_01536_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01536/BraTS2021_01536_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01536"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00107/BraTS2021_00107_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00107/BraTS2021_00107_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00107/BraTS2021_00107_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00107/BraTS2021_00107_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00107/BraTS2021_00107_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00107"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01112/BraTS2021_01112_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01112/BraTS2021_01112_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01112/BraTS2021_01112_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01112/BraTS2021_01112_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01112/BraTS2021_01112_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01112"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00143/BraTS2021_00143_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00143/BraTS2021_00143_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00143/BraTS2021_00143_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00143/BraTS2021_00143_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00143/BraTS2021_00143_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00143"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00220/BraTS2021_00220_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00220/BraTS2021_00220_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00220/BraTS2021_00220_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00220/BraTS2021_00220_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00220/BraTS2021_00220_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00220"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01496/BraTS2021_01496_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01496/BraTS2021_01496_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01496/BraTS2021_01496_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01496/BraTS2021_01496_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01496/BraTS2021_01496_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01496"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00329/BraTS2021_00329_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00329/BraTS2021_00329_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00329/BraTS2021_00329_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00329/BraTS2021_00329_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00329/BraTS2021_00329_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00329"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01474/BraTS2021_01474_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01474/BraTS2021_01474_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01474/BraTS2021_01474_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01474/BraTS2021_01474_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01474/BraTS2021_01474_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01474"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00425/BraTS2021_00425_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00425/BraTS2021_00425_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00425/BraTS2021_00425_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00425/BraTS2021_00425_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00425/BraTS2021_00425_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00425"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00479/BraTS2021_00479_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00479/BraTS2021_00479_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00479/BraTS2021_00479_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00479/BraTS2021_00479_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00479/BraTS2021_00479_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00479"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00267/BraTS2021_00267_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00267/BraTS2021_00267_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00267/BraTS2021_00267_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00267/BraTS2021_00267_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00267/BraTS2021_00267_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00267"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01539/BraTS2021_01539_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01539/BraTS2021_01539_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01539/BraTS2021_01539_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01539/BraTS2021_01539_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01539/BraTS2021_01539_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01539"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01616/BraTS2021_01616_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01616/BraTS2021_01616_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01616/BraTS2021_01616_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01616/BraTS2021_01616_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01616/BraTS2021_01616_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01616"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01572/BraTS2021_01572_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01572/BraTS2021_01572_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01572/BraTS2021_01572_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01572/BraTS2021_01572_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01572/BraTS2021_01572_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01572"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01051/BraTS2021_01051_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01051/BraTS2021_01051_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01051/BraTS2021_01051_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01051/BraTS2021_01051_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01051/BraTS2021_01051_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01051"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00320/BraTS2021_00320_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00320/BraTS2021_00320_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00320/BraTS2021_00320_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00320/BraTS2021_00320_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00320/BraTS2021_00320_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00320"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01039/BraTS2021_01039_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01039/BraTS2021_01039_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01039/BraTS2021_01039_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01039/BraTS2021_01039_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01039/BraTS2021_01039_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01039"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00048/BraTS2021_00048_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00048/BraTS2021_00048_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00048/BraTS2021_00048_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00048/BraTS2021_00048_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00048/BraTS2021_00048_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00048"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00296/BraTS2021_00296_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00296/BraTS2021_00296_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00296/BraTS2021_00296_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00296/BraTS2021_00296_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00296/BraTS2021_00296_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00296"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00373/BraTS2021_00373_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00373/BraTS2021_00373_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00373/BraTS2021_00373_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00373/BraTS2021_00373_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00373/BraTS2021_00373_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00373"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01342/BraTS2021_01342_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01342/BraTS2021_01342_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01342/BraTS2021_01342_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01342/BraTS2021_01342_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01342/BraTS2021_01342_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01342"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01052/BraTS2021_01052_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01052/BraTS2021_01052_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01052/BraTS2021_01052_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01052/BraTS2021_01052_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01052/BraTS2021_01052_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01052"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00545/BraTS2021_00545_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00545/BraTS2021_00545_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00545/BraTS2021_00545_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00545/BraTS2021_00545_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00545/BraTS2021_00545_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00545"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01085/BraTS2021_01085_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01085/BraTS2021_01085_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01085/BraTS2021_01085_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01085/BraTS2021_01085_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01085/BraTS2021_01085_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01085"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01666/BraTS2021_01666_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01666/BraTS2021_01666_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01666/BraTS2021_01666_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01666/BraTS2021_01666_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01666/BraTS2021_01666_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01666"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00009/BraTS2021_00009_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00009/BraTS2021_00009_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00009/BraTS2021_00009_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00009/BraTS2021_00009_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00009/BraTS2021_00009_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00009"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00596/BraTS2021_00596_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00596/BraTS2021_00596_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00596/BraTS2021_00596_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00596/BraTS2021_00596_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00596/BraTS2021_00596_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00596"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00731/BraTS2021_00731_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00731/BraTS2021_00731_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00731/BraTS2021_00731_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00731/BraTS2021_00731_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00731/BraTS2021_00731_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00731"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00116/BraTS2021_00116_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00116/BraTS2021_00116_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00116/BraTS2021_00116_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00116/BraTS2021_00116_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00116/BraTS2021_00116_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00116"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01633/BraTS2021_01633_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01633/BraTS2021_01633_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01633/BraTS2021_01633_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01633/BraTS2021_01633_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01633/BraTS2021_01633_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01633"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01460/BraTS2021_01460_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01460/BraTS2021_01460_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01460/BraTS2021_01460_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01460/BraTS2021_01460_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01460/BraTS2021_01460_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01460"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01356/BraTS2021_01356_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01356/BraTS2021_01356_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01356/BraTS2021_01356_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01356/BraTS2021_01356_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01356/BraTS2021_01356_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01356"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00751/BraTS2021_00751_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00751/BraTS2021_00751_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00751/BraTS2021_00751_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00751/BraTS2021_00751_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00751/BraTS2021_00751_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00751"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01455/BraTS2021_01455_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01455/BraTS2021_01455_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01455/BraTS2021_01455_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01455/BraTS2021_01455_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01455/BraTS2021_01455_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01455"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00456/BraTS2021_00456_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00456/BraTS2021_00456_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00456/BraTS2021_00456_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00456/BraTS2021_00456_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00456/BraTS2021_00456_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00456"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01470/BraTS2021_01470_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01470/BraTS2021_01470_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01470/BraTS2021_01470_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01470/BraTS2021_01470_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01470/BraTS2021_01470_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01470"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01311/BraTS2021_01311_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01311/BraTS2021_01311_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01311/BraTS2021_01311_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01311/BraTS2021_01311_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01311/BraTS2021_01311_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01311"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01512/BraTS2021_01512_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01512/BraTS2021_01512_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01512/BraTS2021_01512_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01512/BraTS2021_01512_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01512/BraTS2021_01512_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01512"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01594/BraTS2021_01594_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01594/BraTS2021_01594_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01594/BraTS2021_01594_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01594/BraTS2021_01594_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01594/BraTS2021_01594_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01594"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01067/BraTS2021_01067_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01067/BraTS2021_01067_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01067/BraTS2021_01067_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01067/BraTS2021_01067_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01067/BraTS2021_01067_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01067"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00650/BraTS2021_00650_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00650/BraTS2021_00650_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00650/BraTS2021_00650_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00650/BraTS2021_00650_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00650/BraTS2021_00650_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00650"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00312/BraTS2021_00312_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00312/BraTS2021_00312_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00312/BraTS2021_00312_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00312/BraTS2021_00312_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00312/BraTS2021_00312_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00312"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00544/BraTS2021_00544_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00544/BraTS2021_00544_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00544/BraTS2021_00544_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00544/BraTS2021_00544_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00544/BraTS2021_00544_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00544"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01321/BraTS2021_01321_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01321/BraTS2021_01321_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01321/BraTS2021_01321_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01321/BraTS2021_01321_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01321/BraTS2021_01321_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01321"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00493/BraTS2021_00493_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00493/BraTS2021_00493_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00493/BraTS2021_00493_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00493/BraTS2021_00493_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00493/BraTS2021_00493_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00493"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00601/BraTS2021_00601_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00601/BraTS2021_00601_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00601/BraTS2021_00601_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00601/BraTS2021_00601_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00601/BraTS2021_00601_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00601"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00802/BraTS2021_00802_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00802/BraTS2021_00802_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00802/BraTS2021_00802_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00802/BraTS2021_00802_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00802/BraTS2021_00802_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00802"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01372/BraTS2021_01372_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01372/BraTS2021_01372_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01372/BraTS2021_01372_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01372/BraTS2021_01372_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01372/BraTS2021_01372_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01372"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01565/BraTS2021_01565_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01565/BraTS2021_01565_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01565/BraTS2021_01565_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01565/BraTS2021_01565_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01565/BraTS2021_01565_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01565"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01131/BraTS2021_01131_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01131/BraTS2021_01131_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01131/BraTS2021_01131_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01131/BraTS2021_01131_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01131/BraTS2021_01131_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01131"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00429/BraTS2021_00429_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00429/BraTS2021_00429_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00429/BraTS2021_00429_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00429/BraTS2021_00429_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00429/BraTS2021_00429_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00429"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00028/BraTS2021_00028_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00028/BraTS2021_00028_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00028/BraTS2021_00028_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00028/BraTS2021_00028_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00028/BraTS2021_00028_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00028"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00137/BraTS2021_00137_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00137/BraTS2021_00137_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00137/BraTS2021_00137_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00137/BraTS2021_00137_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00137/BraTS2021_00137_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00137"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00387/BraTS2021_00387_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00387/BraTS2021_00387_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00387/BraTS2021_00387_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00387/BraTS2021_00387_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00387/BraTS2021_00387_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00387"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00033/BraTS2021_00033_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00033/BraTS2021_00033_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00033/BraTS2021_00033_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00033/BraTS2021_00033_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00033/BraTS2021_00033_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00033"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01142/BraTS2021_01142_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01142/BraTS2021_01142_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01142/BraTS2021_01142_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01142/BraTS2021_01142_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01142/BraTS2021_01142_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01142"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01532/BraTS2021_01532_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01532/BraTS2021_01532_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01532/BraTS2021_01532_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01532/BraTS2021_01532_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01532/BraTS2021_01532_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01532"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00409/BraTS2021_00409_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00409/BraTS2021_00409_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00409/BraTS2021_00409_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00409/BraTS2021_00409_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00409/BraTS2021_00409_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00409"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01029/BraTS2021_01029_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01029/BraTS2021_01029_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01029/BraTS2021_01029_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01029/BraTS2021_01029_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01029/BraTS2021_01029_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01029"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01292/BraTS2021_01292_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01292/BraTS2021_01292_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01292/BraTS2021_01292_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01292/BraTS2021_01292_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01292/BraTS2021_01292_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01292"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00351/BraTS2021_00351_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00351/BraTS2021_00351_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00351/BraTS2021_00351_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00351/BraTS2021_00351_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00351/BraTS2021_00351_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00351"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01442/BraTS2021_01442_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01442/BraTS2021_01442_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01442/BraTS2021_01442_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01442/BraTS2021_01442_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01442/BraTS2021_01442_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01442"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01561/BraTS2021_01561_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01561/BraTS2021_01561_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01561/BraTS2021_01561_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01561/BraTS2021_01561_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01561/BraTS2021_01561_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01561"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00715/BraTS2021_00715_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00715/BraTS2021_00715_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00715/BraTS2021_00715_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00715/BraTS2021_00715_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00715/BraTS2021_00715_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00715"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00639/BraTS2021_00639_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00639/BraTS2021_00639_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00639/BraTS2021_00639_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00639/BraTS2021_00639_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00639/BraTS2021_00639_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00639"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00734/BraTS2021_00734_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00734/BraTS2021_00734_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00734/BraTS2021_00734_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00734/BraTS2021_00734_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00734/BraTS2021_00734_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00734"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00285/BraTS2021_00285_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00285/BraTS2021_00285_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00285/BraTS2021_00285_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00285/BraTS2021_00285_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00285/BraTS2021_00285_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00285"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01238/BraTS2021_01238_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01238/BraTS2021_01238_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01238/BraTS2021_01238_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01238/BraTS2021_01238_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01238/BraTS2021_01238_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01238"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00240/BraTS2021_00240_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00240/BraTS2021_00240_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00240/BraTS2021_00240_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00240/BraTS2021_00240_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00240/BraTS2021_00240_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00240"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01545/BraTS2021_01545_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01545/BraTS2021_01545_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01545/BraTS2021_01545_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01545/BraTS2021_01545_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01545/BraTS2021_01545_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01545"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00641/BraTS2021_00641_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00641/BraTS2021_00641_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00641/BraTS2021_00641_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00641/BraTS2021_00641_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00641/BraTS2021_00641_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00641"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01506/BraTS2021_01506_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01506/BraTS2021_01506_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01506/BraTS2021_01506_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01506/BraTS2021_01506_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01506/BraTS2021_01506_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01506"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00151/BraTS2021_00151_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00151/BraTS2021_00151_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00151/BraTS2021_00151_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00151/BraTS2021_00151_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00151/BraTS2021_00151_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00151"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00304/BraTS2021_00304_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00304/BraTS2021_00304_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00304/BraTS2021_00304_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00304/BraTS2021_00304_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00304/BraTS2021_00304_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00304"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01038/BraTS2021_01038_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01038/BraTS2021_01038_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01038/BraTS2021_01038_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01038/BraTS2021_01038_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01038/BraTS2021_01038_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01038"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00078/BraTS2021_00078_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00078/BraTS2021_00078_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00078/BraTS2021_00078_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00078/BraTS2021_00078_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00078/BraTS2021_00078_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00078"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00111/BraTS2021_00111_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00111/BraTS2021_00111_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00111/BraTS2021_00111_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00111/BraTS2021_00111_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00111/BraTS2021_00111_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00111"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00331/BraTS2021_00331_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00331/BraTS2021_00331_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00331/BraTS2021_00331_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00331/BraTS2021_00331_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00331/BraTS2021_00331_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00331"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01033/BraTS2021_01033_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01033/BraTS2021_01033_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01033/BraTS2021_01033_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01033/BraTS2021_01033_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01033/BraTS2021_01033_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01033"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01638/BraTS2021_01638_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01638/BraTS2021_01638_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01638/BraTS2021_01638_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01638/BraTS2021_01638_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01638/BraTS2021_01638_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01638"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01054/BraTS2021_01054_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01054/BraTS2021_01054_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01054/BraTS2021_01054_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01054/BraTS2021_01054_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01054/BraTS2021_01054_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01054"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01026/BraTS2021_01026_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01026/BraTS2021_01026_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01026/BraTS2021_01026_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01026/BraTS2021_01026_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01026/BraTS2021_01026_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01026"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00036/BraTS2021_00036_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00036/BraTS2021_00036_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00036/BraTS2021_00036_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00036/BraTS2021_00036_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00036/BraTS2021_00036_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00036"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00583/BraTS2021_00583_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00583/BraTS2021_00583_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00583/BraTS2021_00583_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00583/BraTS2021_00583_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00583/BraTS2021_00583_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00583"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01654/BraTS2021_01654_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01654/BraTS2021_01654_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01654/BraTS2021_01654_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01654/BraTS2021_01654_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01654/BraTS2021_01654_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01654"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01145/BraTS2021_01145_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01145/BraTS2021_01145_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01145/BraTS2021_01145_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01145/BraTS2021_01145_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01145/BraTS2021_01145_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01145"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01486/BraTS2021_01486_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01486/BraTS2021_01486_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01486/BraTS2021_01486_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01486/BraTS2021_01486_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01486/BraTS2021_01486_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01486"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01659/BraTS2021_01659_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01659/BraTS2021_01659_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01659/BraTS2021_01659_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01659/BraTS2021_01659_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01659/BraTS2021_01659_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01659"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00413/BraTS2021_00413_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00413/BraTS2021_00413_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00413/BraTS2021_00413_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00413/BraTS2021_00413_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00413/BraTS2021_00413_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00413"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01421/BraTS2021_01421_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01421/BraTS2021_01421_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01421/BraTS2021_01421_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01421/BraTS2021_01421_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01421/BraTS2021_01421_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01421"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00250/BraTS2021_00250_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00250/BraTS2021_00250_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00250/BraTS2021_00250_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00250/BraTS2021_00250_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00250/BraTS2021_00250_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00250"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01257/BraTS2021_01257_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01257/BraTS2021_01257_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01257/BraTS2021_01257_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01257/BraTS2021_01257_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01257/BraTS2021_01257_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01257"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01070/BraTS2021_01070_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01070/BraTS2021_01070_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01070/BraTS2021_01070_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01070/BraTS2021_01070_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01070/BraTS2021_01070_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01070"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00032/BraTS2021_00032_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00032/BraTS2021_00032_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00032/BraTS2021_00032_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00032/BraTS2021_00032_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00032/BraTS2021_00032_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00032"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01156/BraTS2021_01156_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01156/BraTS2021_01156_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01156/BraTS2021_01156_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01156/BraTS2021_01156_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01156/BraTS2021_01156_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01156"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00228/BraTS2021_00228_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00228/BraTS2021_00228_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00228/BraTS2021_00228_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00228/BraTS2021_00228_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00228/BraTS2021_00228_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00228"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01272/BraTS2021_01272_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01272/BraTS2021_01272_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01272/BraTS2021_01272_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01272/BraTS2021_01272_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01272/BraTS2021_01272_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01272"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01581/BraTS2021_01581_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01581/BraTS2021_01581_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01581/BraTS2021_01581_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01581/BraTS2021_01581_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01581/BraTS2021_01581_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01581"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00834/BraTS2021_00834_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00834/BraTS2021_00834_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00834/BraTS2021_00834_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00834/BraTS2021_00834_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00834/BraTS2021_00834_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00834"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00005/BraTS2021_00005_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00005/BraTS2021_00005_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00005/BraTS2021_00005_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00005/BraTS2021_00005_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00005/BraTS2021_00005_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00005"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00288/BraTS2021_00288_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00288/BraTS2021_00288_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00288/BraTS2021_00288_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00288/BraTS2021_00288_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00288/BraTS2021_00288_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00288"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00570/BraTS2021_00570_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00570/BraTS2021_00570_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00570/BraTS2021_00570_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00570/BraTS2021_00570_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00570/BraTS2021_00570_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00570"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01143/BraTS2021_01143_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01143/BraTS2021_01143_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01143/BraTS2021_01143_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01143/BraTS2021_01143_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01143/BraTS2021_01143_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01143"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00077/BraTS2021_00077_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00077/BraTS2021_00077_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00077/BraTS2021_00077_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00077/BraTS2021_00077_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00077/BraTS2021_00077_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00077"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00011/BraTS2021_00011_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00011/BraTS2021_00011_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00011/BraTS2021_00011_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00011/BraTS2021_00011_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00011/BraTS2021_00011_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00011"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01230/BraTS2021_01230_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01230/BraTS2021_01230_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01230/BraTS2021_01230_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01230/BraTS2021_01230_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01230/BraTS2021_01230_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01230"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01643/BraTS2021_01643_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01643/BraTS2021_01643_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01643/BraTS2021_01643_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01643/BraTS2021_01643_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01643/BraTS2021_01643_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01643"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00375/BraTS2021_00375_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00375/BraTS2021_00375_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00375/BraTS2021_00375_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00375/BraTS2021_00375_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00375/BraTS2021_00375_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00375"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00416/BraTS2021_00416_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00416/BraTS2021_00416_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00416/BraTS2021_00416_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00416/BraTS2021_00416_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00416/BraTS2021_00416_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00416"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01423/BraTS2021_01423_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01423/BraTS2021_01423_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01423/BraTS2021_01423_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01423/BraTS2021_01423_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01423/BraTS2021_01423_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01423"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01312/BraTS2021_01312_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01312/BraTS2021_01312_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01312/BraTS2021_01312_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01312/BraTS2021_01312_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01312/BraTS2021_01312_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01312"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01106/BraTS2021_01106_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01106/BraTS2021_01106_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01106/BraTS2021_01106_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01106/BraTS2021_01106_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01106/BraTS2021_01106_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01106"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01204/BraTS2021_01204_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01204/BraTS2021_01204_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01204/BraTS2021_01204_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01204/BraTS2021_01204_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01204/BraTS2021_01204_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01204"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01064/BraTS2021_01064_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01064/BraTS2021_01064_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01064/BraTS2021_01064_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01064/BraTS2021_01064_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01064/BraTS2021_01064_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01064"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00598/BraTS2021_00598_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00598/BraTS2021_00598_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00598/BraTS2021_00598_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00598/BraTS2021_00598_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00598/BraTS2021_00598_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00598"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00157/BraTS2021_00157_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00157/BraTS2021_00157_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00157/BraTS2021_00157_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00157/BraTS2021_00157_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00157/BraTS2021_00157_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00157"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01558/BraTS2021_01558_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01558/BraTS2021_01558_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01558/BraTS2021_01558_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01558/BraTS2021_01558_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01558/BraTS2021_01558_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01558"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01577/BraTS2021_01577_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01577/BraTS2021_01577_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01577/BraTS2021_01577_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01577/BraTS2021_01577_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01577/BraTS2021_01577_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01577"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00378/BraTS2021_00378_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00378/BraTS2021_00378_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00378/BraTS2021_00378_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00378/BraTS2021_00378_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00378/BraTS2021_00378_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00378"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01195/BraTS2021_01195_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01195/BraTS2021_01195_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01195/BraTS2021_01195_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01195/BraTS2021_01195_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01195/BraTS2021_01195_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01195"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00303/BraTS2021_00303_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00303/BraTS2021_00303_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00303/BraTS2021_00303_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00303/BraTS2021_00303_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00303/BraTS2021_00303_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00303"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00201/BraTS2021_00201_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00201/BraTS2021_00201_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00201/BraTS2021_00201_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00201/BraTS2021_00201_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00201/BraTS2021_00201_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00201"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01365/BraTS2021_01365_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01365/BraTS2021_01365_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01365/BraTS2021_01365_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01365/BraTS2021_01365_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01365/BraTS2021_01365_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01365"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01427/BraTS2021_01427_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01427/BraTS2021_01427_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01427/BraTS2021_01427_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01427/BraTS2021_01427_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01427/BraTS2021_01427_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01427"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00831/BraTS2021_00831_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00831/BraTS2021_00831_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00831/BraTS2021_00831_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00831/BraTS2021_00831_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00831/BraTS2021_00831_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00831"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00624/BraTS2021_00624_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00624/BraTS2021_00624_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00624/BraTS2021_00624_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00624/BraTS2021_00624_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00624/BraTS2021_00624_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00624"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01391/BraTS2021_01391_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01391/BraTS2021_01391_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01391/BraTS2021_01391_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01391/BraTS2021_01391_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01391/BraTS2021_01391_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01391"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01327/BraTS2021_01327_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01327/BraTS2021_01327_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01327/BraTS2021_01327_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01327/BraTS2021_01327_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01327/BraTS2021_01327_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01327"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01520/BraTS2021_01520_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01520/BraTS2021_01520_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01520/BraTS2021_01520_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01520/BraTS2021_01520_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01520/BraTS2021_01520_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01520"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00051/BraTS2021_00051_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00051/BraTS2021_00051_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00051/BraTS2021_00051_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00051/BraTS2021_00051_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00051/BraTS2021_00051_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00051"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00625/BraTS2021_00625_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00625/BraTS2021_00625_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00625/BraTS2021_00625_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00625/BraTS2021_00625_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00625/BraTS2021_00625_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00625"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01180/BraTS2021_01180_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01180/BraTS2021_01180_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01180/BraTS2021_01180_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01180/BraTS2021_01180_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01180/BraTS2021_01180_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01180"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00136/BraTS2021_00136_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00136/BraTS2021_00136_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00136/BraTS2021_00136_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00136/BraTS2021_00136_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00136/BraTS2021_00136_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00136"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01555/BraTS2021_01555_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01555/BraTS2021_01555_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01555/BraTS2021_01555_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01555/BraTS2021_01555_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01555/BraTS2021_01555_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01555"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00557/BraTS2021_00557_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00557/BraTS2021_00557_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00557/BraTS2021_00557_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00557/BraTS2021_00557_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00557/BraTS2021_00557_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00557"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00400/BraTS2021_00400_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00400/BraTS2021_00400_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00400/BraTS2021_00400_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00400/BraTS2021_00400_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00400/BraTS2021_00400_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00400"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00729/BraTS2021_00729_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00729/BraTS2021_00729_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00729/BraTS2021_00729_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00729/BraTS2021_00729_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00729/BraTS2021_00729_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00729"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01514/BraTS2021_01514_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01514/BraTS2021_01514_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01514/BraTS2021_01514_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01514/BraTS2021_01514_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01514/BraTS2021_01514_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01514"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01295/BraTS2021_01295_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01295/BraTS2021_01295_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01295/BraTS2021_01295_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01295/BraTS2021_01295_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01295/BraTS2021_01295_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01295"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00604/BraTS2021_00604_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00604/BraTS2021_00604_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00604/BraTS2021_00604_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00604/BraTS2021_00604_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00604/BraTS2021_00604_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00604"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00803/BraTS2021_00803_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00803/BraTS2021_00803_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00803/BraTS2021_00803_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00803/BraTS2021_00803_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00803/BraTS2021_00803_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00803"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01665/BraTS2021_01665_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01665/BraTS2021_01665_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01665/BraTS2021_01665_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01665/BraTS2021_01665_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01665/BraTS2021_01665_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01665"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01662/BraTS2021_01662_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01662/BraTS2021_01662_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01662/BraTS2021_01662_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01662/BraTS2021_01662_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01662/BraTS2021_01662_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01662"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01650/BraTS2021_01650_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01650/BraTS2021_01650_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01650/BraTS2021_01650_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01650/BraTS2021_01650_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01650/BraTS2021_01650_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01650"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01611/BraTS2021_01611_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01611/BraTS2021_01611_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01611/BraTS2021_01611_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01611/BraTS2021_01611_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01611/BraTS2021_01611_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01611"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01498/BraTS2021_01498_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01498/BraTS2021_01498_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01498/BraTS2021_01498_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01498/BraTS2021_01498_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01498/BraTS2021_01498_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01498"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00386/BraTS2021_00386_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00386/BraTS2021_00386_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00386/BraTS2021_00386_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00386/BraTS2021_00386_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00386/BraTS2021_00386_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00386"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01576/BraTS2021_01576_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01576/BraTS2021_01576_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01576/BraTS2021_01576_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01576/BraTS2021_01576_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01576/BraTS2021_01576_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01576"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00021/BraTS2021_00021_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00021/BraTS2021_00021_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00021/BraTS2021_00021_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00021/BraTS2021_00021_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00021/BraTS2021_00021_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00021"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01023/BraTS2021_01023_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01023/BraTS2021_01023_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01023/BraTS2021_01023_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01023/BraTS2021_01023_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01023/BraTS2021_01023_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01023"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01271/BraTS2021_01271_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01271/BraTS2021_01271_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01271/BraTS2021_01271_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01271/BraTS2021_01271_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01271/BraTS2021_01271_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01271"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01172/BraTS2021_01172_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01172/BraTS2021_01172_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01172/BraTS2021_01172_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01172/BraTS2021_01172_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01172/BraTS2021_01172_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01172"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01092/BraTS2021_01092_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01092/BraTS2021_01092_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01092/BraTS2021_01092_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01092/BraTS2021_01092_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01092/BraTS2021_01092_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01092"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00008/BraTS2021_00008_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00008/BraTS2021_00008_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00008/BraTS2021_00008_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00008/BraTS2021_00008_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00008/BraTS2021_00008_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00008"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00708/BraTS2021_00708_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00708/BraTS2021_00708_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00708/BraTS2021_00708_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00708/BraTS2021_00708_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00708/BraTS2021_00708_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00708"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01574/BraTS2021_01574_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01574/BraTS2021_01574_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01574/BraTS2021_01574_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01574/BraTS2021_01574_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01574/BraTS2021_01574_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01574"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01395/BraTS2021_01395_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01395/BraTS2021_01395_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01395/BraTS2021_01395_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01395/BraTS2021_01395_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01395/BraTS2021_01395_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01395"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00146/BraTS2021_00146_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00146/BraTS2021_00146_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00146/BraTS2021_00146_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00146/BraTS2021_00146_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00146/BraTS2021_00146_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00146"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01167/BraTS2021_01167_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01167/BraTS2021_01167_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01167/BraTS2021_01167_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01167/BraTS2021_01167_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01167/BraTS2021_01167_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01167"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01037/BraTS2021_01037_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01037/BraTS2021_01037_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01037/BraTS2021_01037_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01037/BraTS2021_01037_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01037/BraTS2021_01037_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01037"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01404/BraTS2021_01404_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01404/BraTS2021_01404_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01404/BraTS2021_01404_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01404/BraTS2021_01404_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01404/BraTS2021_01404_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01404"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00158/BraTS2021_00158_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00158/BraTS2021_00158_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00158/BraTS2021_00158_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00158/BraTS2021_00158_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00158/BraTS2021_00158_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00158"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01543/BraTS2021_01543_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01543/BraTS2021_01543_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01543/BraTS2021_01543_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01543/BraTS2021_01543_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01543/BraTS2021_01543_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01543"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00221/BraTS2021_00221_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00221/BraTS2021_00221_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00221/BraTS2021_00221_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00221/BraTS2021_00221_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00221/BraTS2021_00221_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00221"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01422/BraTS2021_01422_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01422/BraTS2021_01422_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01422/BraTS2021_01422_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01422/BraTS2021_01422_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01422/BraTS2021_01422_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01422"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01657/BraTS2021_01657_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01657/BraTS2021_01657_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01657/BraTS2021_01657_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01657/BraTS2021_01657_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01657/BraTS2021_01657_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01657"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00140/BraTS2021_00140_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00140/BraTS2021_00140_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00140/BraTS2021_00140_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00140/BraTS2021_00140_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00140/BraTS2021_00140_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00140"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01128/BraTS2021_01128_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01128/BraTS2021_01128_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01128/BraTS2021_01128_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01128/BraTS2021_01128_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01128/BraTS2021_01128_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01128"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00759/BraTS2021_00759_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00759/BraTS2021_00759_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00759/BraTS2021_00759_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00759/BraTS2021_00759_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00759/BraTS2021_00759_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00759"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00687/BraTS2021_00687_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00687/BraTS2021_00687_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00687/BraTS2021_00687_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00687/BraTS2021_00687_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00687/BraTS2021_00687_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00687"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01451/BraTS2021_01451_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01451/BraTS2021_01451_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01451/BraTS2021_01451_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01451/BraTS2021_01451_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01451/BraTS2021_01451_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01451"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00117/BraTS2021_00117_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00117/BraTS2021_00117_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00117/BraTS2021_00117_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00117/BraTS2021_00117_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00117/BraTS2021_00117_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00117"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00501/BraTS2021_00501_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00501/BraTS2021_00501_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00501/BraTS2021_00501_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00501/BraTS2021_00501_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00501/BraTS2021_00501_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00501"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01646/BraTS2021_01646_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01646/BraTS2021_01646_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01646/BraTS2021_01646_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01646/BraTS2021_01646_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01646/BraTS2021_01646_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01646"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00160/BraTS2021_00160_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00160/BraTS2021_00160_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00160/BraTS2021_00160_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00160/BraTS2021_00160_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00160/BraTS2021_00160_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00160"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00593/BraTS2021_00593_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00593/BraTS2021_00593_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00593/BraTS2021_00593_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00593/BraTS2021_00593_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00593/BraTS2021_00593_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00593"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01184/BraTS2021_01184_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01184/BraTS2021_01184_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01184/BraTS2021_01184_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01184/BraTS2021_01184_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01184/BraTS2021_01184_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01184"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01406/BraTS2021_01406_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01406/BraTS2021_01406_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01406/BraTS2021_01406_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01406/BraTS2021_01406_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01406/BraTS2021_01406_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01406"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01621/BraTS2021_01621_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01621/BraTS2021_01621_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01621/BraTS2021_01621_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01621/BraTS2021_01621_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01621/BraTS2021_01621_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01621"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00661/BraTS2021_00661_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00661/BraTS2021_00661_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00661/BraTS2021_00661_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00661/BraTS2021_00661_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00661/BraTS2021_00661_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00661"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01305/BraTS2021_01305_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01305/BraTS2021_01305_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01305/BraTS2021_01305_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01305/BraTS2021_01305_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01305/BraTS2021_01305_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01305"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01091/BraTS2021_01091_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01091/BraTS2021_01091_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01091/BraTS2021_01091_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01091/BraTS2021_01091_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01091/BraTS2021_01091_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01091"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01412/BraTS2021_01412_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01412/BraTS2021_01412_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01412/BraTS2021_01412_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01412/BraTS2021_01412_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01412/BraTS2021_01412_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01412"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01447/BraTS2021_01447_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01447/BraTS2021_01447_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01447/BraTS2021_01447_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01447/BraTS2021_01447_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01447/BraTS2021_01447_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01447"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01236/BraTS2021_01236_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01236/BraTS2021_01236_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01236/BraTS2021_01236_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01236/BraTS2021_01236_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01236/BraTS2021_01236_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01236"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00510/BraTS2021_00510_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00510/BraTS2021_00510_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00510/BraTS2021_00510_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00510/BraTS2021_00510_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00510/BraTS2021_00510_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00510"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00430/BraTS2021_00430_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00430/BraTS2021_00430_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00430/BraTS2021_00430_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00430/BraTS2021_00430_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00430/BraTS2021_00430_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00430"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00548/BraTS2021_00548_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00548/BraTS2021_00548_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00548/BraTS2021_00548_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00548/BraTS2021_00548_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00548/BraTS2021_00548_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00548"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00016/BraTS2021_00016_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00016/BraTS2021_00016_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00016/BraTS2021_00016_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00016/BraTS2021_00016_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00016/BraTS2021_00016_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00016"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01228/BraTS2021_01228_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01228/BraTS2021_01228_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01228/BraTS2021_01228_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01228/BraTS2021_01228_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01228/BraTS2021_01228_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01228"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00421/BraTS2021_00421_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00421/BraTS2021_00421_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00421/BraTS2021_00421_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00421/BraTS2021_00421_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00421/BraTS2021_00421_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00421"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01239/BraTS2021_01239_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01239/BraTS2021_01239_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01239/BraTS2021_01239_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01239/BraTS2021_01239_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01239/BraTS2021_01239_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01239"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01517/BraTS2021_01517_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01517/BraTS2021_01517_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01517/BraTS2021_01517_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01517/BraTS2021_01517_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01517/BraTS2021_01517_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01517"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00517/BraTS2021_00517_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00517/BraTS2021_00517_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00517/BraTS2021_00517_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00517/BraTS2021_00517_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00517/BraTS2021_00517_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00517"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00561/BraTS2021_00561_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00561/BraTS2021_00561_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00561/BraTS2021_00561_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00561/BraTS2021_00561_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00561/BraTS2021_00561_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00561"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01369/BraTS2021_01369_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01369/BraTS2021_01369_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01369/BraTS2021_01369_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01369/BraTS2021_01369_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01369/BraTS2021_01369_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01369"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00777/BraTS2021_00777_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00777/BraTS2021_00777_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00777/BraTS2021_00777_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00777/BraTS2021_00777_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00777/BraTS2021_00777_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00777"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00498/BraTS2021_00498_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00498/BraTS2021_00498_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00498/BraTS2021_00498_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00498/BraTS2021_00498_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00498/BraTS2021_00498_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00498"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00830/BraTS2021_00830_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00830/BraTS2021_00830_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00830/BraTS2021_00830_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00830/BraTS2021_00830_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00830/BraTS2021_00830_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00830"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00469/BraTS2021_00469_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00469/BraTS2021_00469_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00469/BraTS2021_00469_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00469/BraTS2021_00469_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00469/BraTS2021_00469_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00469"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00410/BraTS2021_00410_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00410/BraTS2021_00410_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00410/BraTS2021_00410_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00410/BraTS2021_00410_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00410/BraTS2021_00410_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00410"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00283/BraTS2021_00283_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00283/BraTS2021_00283_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00283/BraTS2021_00283_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00283/BraTS2021_00283_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00283/BraTS2021_00283_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00283"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00756/BraTS2021_00756_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00756/BraTS2021_00756_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00756/BraTS2021_00756_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00756/BraTS2021_00756_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00756/BraTS2021_00756_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00756"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00399/BraTS2021_00399_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00399/BraTS2021_00399_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00399/BraTS2021_00399_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00399/BraTS2021_00399_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00399/BraTS2021_00399_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00399"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00455/BraTS2021_00455_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00455/BraTS2021_00455_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00455/BraTS2021_00455_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00455/BraTS2021_00455_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00455/BraTS2021_00455_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00455"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00640/BraTS2021_00640_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00640/BraTS2021_00640_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00640/BraTS2021_00640_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00640/BraTS2021_00640_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00640/BraTS2021_00640_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00640"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00293/BraTS2021_00293_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00293/BraTS2021_00293_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00293/BraTS2021_00293_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00293/BraTS2021_00293_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00293/BraTS2021_00293_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00293"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01178/BraTS2021_01178_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01178/BraTS2021_01178_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01178/BraTS2021_01178_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01178/BraTS2021_01178_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01178/BraTS2021_01178_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01178"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00516/BraTS2021_00516_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00516/BraTS2021_00516_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00516/BraTS2021_00516_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00516/BraTS2021_00516_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00516/BraTS2021_00516_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00516"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00318/BraTS2021_00318_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00318/BraTS2021_00318_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00318/BraTS2021_00318_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00318/BraTS2021_00318_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00318/BraTS2021_00318_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00318"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01068/BraTS2021_01068_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01068/BraTS2021_01068_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01068/BraTS2021_01068_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01068/BraTS2021_01068_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01068/BraTS2021_01068_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01068"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01027/BraTS2021_01027_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01027/BraTS2021_01027_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01027/BraTS2021_01027_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01027/BraTS2021_01027_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01027/BraTS2021_01027_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01027"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01169/BraTS2021_01169_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01169/BraTS2021_01169_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01169/BraTS2021_01169_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01169/BraTS2021_01169_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01169/BraTS2021_01169_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01169"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00814/BraTS2021_00814_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00814/BraTS2021_00814_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00814/BraTS2021_00814_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00814/BraTS2021_00814_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00814/BraTS2021_00814_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00814"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01242/BraTS2021_01242_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01242/BraTS2021_01242_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01242/BraTS2021_01242_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01242/BraTS2021_01242_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01242/BraTS2021_01242_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01242"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01458/BraTS2021_01458_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01458/BraTS2021_01458_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01458/BraTS2021_01458_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01458/BraTS2021_01458_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01458/BraTS2021_01458_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01458"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01628/BraTS2021_01628_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01628/BraTS2021_01628_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01628/BraTS2021_01628_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01628/BraTS2021_01628_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01628/BraTS2021_01628_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01628"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01415/BraTS2021_01415_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01415/BraTS2021_01415_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01415/BraTS2021_01415_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01415/BraTS2021_01415_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01415/BraTS2021_01415_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01415"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00659/BraTS2021_00659_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00659/BraTS2021_00659_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00659/BraTS2021_00659_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00659/BraTS2021_00659_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00659/BraTS2021_00659_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00659"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00730/BraTS2021_00730_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00730/BraTS2021_00730_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00730/BraTS2021_00730_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00730/BraTS2021_00730_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00730/BraTS2021_00730_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00730"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00778/BraTS2021_00778_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00778/BraTS2021_00778_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00778/BraTS2021_00778_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00778/BraTS2021_00778_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00778/BraTS2021_00778_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00778"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00675/BraTS2021_00675_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00675/BraTS2021_00675_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00675/BraTS2021_00675_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00675/BraTS2021_00675_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00675/BraTS2021_00675_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00675"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01468/BraTS2021_01468_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01468/BraTS2021_01468_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01468/BraTS2021_01468_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01468/BraTS2021_01468_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01468/BraTS2021_01468_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01468"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01612/BraTS2021_01612_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01612/BraTS2021_01612_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01612/BraTS2021_01612_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01612/BraTS2021_01612_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01612/BraTS2021_01612_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01612"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01079/BraTS2021_01079_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01079/BraTS2021_01079_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01079/BraTS2021_01079_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01079/BraTS2021_01079_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_01079/BraTS2021_01079_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_01079"
+    },
+    {
+      "image": [
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00740/BraTS2021_00740_flair.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00740/BraTS2021_00740_t1ce.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00740/BraTS2021_00740_t1.nii.gz",
+        "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00740/BraTS2021_00740_t2.nii.gz"
+      ],
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/BraTS21/BraTS2021_Training_Data/BraTS2021_00740/BraTS2021_00740_seg.nii.gz",
+      "modality": "mr",
+      "scan": "BraTS2021_00740"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+ "num_classes": 3,
+ "name": "msd_hepaticvessel",
+ "target_spacing": [
+  1.5,
+  1.5,
+  1.5
+ ],
+ "patch_size": [
+  128,
+  128,
+  96
+ ],
+ "records": [
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_294.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_294.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_294"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_393.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_393.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_393"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_080.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_080.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_080"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_388.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_388.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_388"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_333.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_333.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_333"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_240.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_240.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_240"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_219.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_219.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_219"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_049.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_049.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_049"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_433.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_433.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_433"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_020.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_020.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_020"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_005.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_005.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_005"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_299.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_299.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_299"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_184.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_184.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_184"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_100.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_100.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_100"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_446.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_446.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_446"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_004.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_004.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_004"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_151.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_151.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_151"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_209.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_209.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_209"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_408.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_408.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_408"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_217.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_217.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_217"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_040.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_040.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_040"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_397.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_397.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_397"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_208.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_208.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_208"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_062.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_062.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_062"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_144.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_144.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_144"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_086.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_086.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_086"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_112.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_112.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_112"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_039.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_039.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_039"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_123.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_123.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_123"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/imagesTr/hepaticvessel_185.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task08_HepaticVessel/labelsTr/hepaticvessel_185.nii.gz",
+   "modality": "ct",
+   "scan": "hepaticvessel_185"
+  }
+ ],
+ "derived_from": {
+  "manifest": "finetune/data/msd_hepaticvessel_niftimanifest_val.json",
+  "target_spacing": [
+   0.796875,
+   0.796875,
+   5.0
+  ],
+  "patch_size": [
+   128,
+   128,
+   32
+  ],
+  "why": "2026-10-22 scale test: 1.5 mm isotropic ~ the pretraining grid (whole volume -> 256^3: CT-RATE ~1.43 x 1.43 x 1.32 mm); records unchanged"
+ }
+}

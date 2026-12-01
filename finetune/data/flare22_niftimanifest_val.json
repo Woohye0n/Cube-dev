@@ -1,0 +1,46 @@
+{
+  "num_classes": 14,
+  "name": "flare22",
+  "target_spacing": [
+    0.7939454913139343,
+    0.7939454913139343,
+    2.5
+  ],
+  "patch_size": [
+    128,
+    128,
+    96
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/imagesTr/FLARE22_Tr_0028_0000.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/labelsTr/FLARE22_Tr_0028.nii.gz",
+      "modality": "ct",
+      "scan": "FLARE22_Tr_0028"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/imagesTr/FLARE22_Tr_0048_0000.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/labelsTr/FLARE22_Tr_0048.nii.gz",
+      "modality": "ct",
+      "scan": "FLARE22_Tr_0048"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/imagesTr/FLARE22_Tr_0046_0000.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/labelsTr/FLARE22_Tr_0046.nii.gz",
+      "modality": "ct",
+      "scan": "FLARE22_Tr_0046"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/imagesTr/FLARE22_Tr_0047_0000.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/labelsTr/FLARE22_Tr_0047.nii.gz",
+      "modality": "ct",
+      "scan": "FLARE22_Tr_0047"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/imagesTr/FLARE22_Tr_0018_0000.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Flare22/labelsTr/FLARE22_Tr_0018.nii.gz",
+      "modality": "ct",
+      "scan": "FLARE22_Tr_0018"
+    }
+  ]
+}

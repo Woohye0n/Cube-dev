@@ -1,0 +1,214 @@
+{
+  "num_classes": 2,
+  "name": "msd_spleen",
+  "target_spacing": [
+    0.8046879768371582,
+    0.8046879768371582,
+    5.0
+  ],
+  "patch_size": [
+    128,
+    128,
+    96
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_44.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_44.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_44"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_47.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_47.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_47"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_33.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_33.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_33"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_32.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_32.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_32"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_60.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_60.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_60"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_41.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_41.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_41"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_21.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_21.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_21"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_46.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_46.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_46"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_53.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_53.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_53"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_52.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_52.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_52"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_45.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_45.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_45"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_18.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_18.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_18"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_49.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_49.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_49"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_22.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_22.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_22"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_40.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_40.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_40"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_20.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_20.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_20"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_62.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_62.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_62"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_38.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_38.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_38"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_31.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_31.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_31"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_14.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_14.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_14"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_10.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_10.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_10"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_27.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_27.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_27"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_29.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_29.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_29"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_6.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_6.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_6"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_24.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_24.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_24"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_26.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_26.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_26"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_8.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_8.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_8"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_13.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_13.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_13"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_61.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_61.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_61"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_59.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_59.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_59"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_12.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_12.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_12"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_25.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_25.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_25"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_2.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_2.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_2"
+    }
+  ]
+}

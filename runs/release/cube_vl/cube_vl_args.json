@@ -1,0 +1,13 @@
+{
+  "backbone": "qwen35",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "attn": "sdpa",
+  "max_tiles": 32,
+  "grid_merge": 2,
+  "no_thumbnail": false,
+  "thumb_from_tile": true,
+  "keep_all_cells": false,
+  "tile_rule": "ceil",
+  "raster": "sar"
+}

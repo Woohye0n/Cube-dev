@@ -1,0 +1,198 @@
+{
+ "num_classes": 3,
+ "name": "msd_pancreas",
+ "target_spacing": [
+  1.5,
+  1.5,
+  1.5
+ ],
+ "patch_size": [
+  128,
+  128,
+  96
+ ],
+ "records": [
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_339.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_339.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_339"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_418.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_418.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_418"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_219.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_219.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_219"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_310.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_310.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_310"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_089.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_089.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_089"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_334.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_334.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_334"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_091.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_091.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_091"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_048.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_048.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_048"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_071.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_071.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_071"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_243.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_243.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_243"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_398.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_398.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_398"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_402.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_402.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_402"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_172.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_172.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_172"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_217.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_217.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_217"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_236.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_236.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_236"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_235.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_235.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_235"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_372.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_372.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_372"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_103.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_103.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_103"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_191.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_191.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_191"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_129.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_129.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_129"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_343.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_343.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_343"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_305.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_305.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_305"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_170.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_170.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_170"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_167.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_167.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_167"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_299.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_299.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_299"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_312.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_312.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_312"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_401.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_401.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_401"
+  },
+  {
+   "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/imagesTr/pancreas_137.nii.gz",
+   "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task07_Pancreas/labelsTr/pancreas_137.nii.gz",
+   "modality": "ct",
+   "scan": "pancreas_137"
+  }
+ ],
+ "derived_from": {
+  "manifest": "finetune/data/msd_pancreas_niftimanifest_val.json",
+  "target_spacing": [
+   0.8144530057907104,
+   0.8144530057907104,
+   2.5
+  ],
+  "patch_size": [
+   128,
+   128,
+   96
+  ],
+  "why": "2026-10-22 scale test: 1.5 mm isotropic ~ the pretraining grid (whole volume -> 256^3: CT-RATE ~1.43 x 1.43 x 1.32 mm); records unchanged"
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Vanilla-I-JEPA",
+  "architecture": "Primus-M (dynamic_network_architectures Primus)",
+  "primus_kwargs": {
+    "embed_dim": 864,
+    "patch_embed_size": [
+      8,
+      8,
+      8
+    ],
+    "eva_depth": 16,
+    "eva_numheads": 12,
+    "use_abs_pos_embed": false,
+    "use_rot_pos_emb": true,
+    "drop_path_rate": 0.0,
+    "init_values": 0.1,
+    "scale_attn_inner": true,
+    "num_register_tokens": 0
+  },
+  "input_channels": 1,
+  "input_size": [
+    160,
+    160,
+    160
+  ],
+  "spacing_mm": 2.0,
+  "orientation": "RAS+",
+  "array_axes": "(S, R, A)",
+  "intensity": "per-volume percentiles p0.5 / p99.5 -> [0, 1], clipped (CT and MRI)",
+  "objective": "I-JEPA without degradation synthesis (EMA target encoder)",
+  "parameters": 144085536,
+  "dtype": "float32"
+}

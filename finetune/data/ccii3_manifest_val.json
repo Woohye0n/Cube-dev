@@ -1,0 +1,2563 @@
+{
+  "num_classes": 3,
+  "task": "ccii_3class_diagnosis",
+  "label_map": {
+    "Normal": 0,
+    "CP": 1,
+    "NCP": 2
+  },
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2230-s685.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2230",
+      "scan": "685",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3887-s5401.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3887",
+      "scan": "5401",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1880-s335.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1880",
+      "scan": "335",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p747-s182.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "747",
+      "scan": "182",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2072-s527.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2072",
+      "scan": "527",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1674-s811.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1674",
+      "scan": "811",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2629-s139.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2629",
+      "scan": "139",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1854-s309.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1854",
+      "scan": "309",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2001-s456.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2001",
+      "scan": "456",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1678-s828.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1678",
+      "scan": "828",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1899-s354.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1899",
+      "scan": "354",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1866-s321.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1866",
+      "scan": "321",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3900-s5431.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3900",
+      "scan": "5431",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2606-s116.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2606",
+      "scan": "116",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1672-s796.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1672",
+      "scan": "796",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1826-s281.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1826",
+      "scan": "281",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1798-s253.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1798",
+      "scan": "253",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1676-s818.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1676",
+      "scan": "818",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3916-s5459.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3916",
+      "scan": "5459",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1884-s339.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1884",
+      "scan": "339",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1897-s352.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1897",
+      "scan": "352",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p773-s208.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "773",
+      "scan": "208",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2046-s501.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2046",
+      "scan": "501",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2265-s720.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2265",
+      "scan": "720",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1916-s371.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1916",
+      "scan": "371",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p794-s229.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "794",
+      "scan": "229",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3913-s5454.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3913",
+      "scan": "5454",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2251-s706.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2251",
+      "scan": "706",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1896-s351.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1896",
+      "scan": "351",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1765-s1148.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1765",
+      "scan": "1148",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p749-s184.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "749",
+      "scan": "184",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1719-s993.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1719",
+      "scan": "993",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2138-s593.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2138",
+      "scan": "593",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1723-s1004.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1723",
+      "scan": "1004",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1828-s283.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1828",
+      "scan": "283",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3906-s5439.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3906",
+      "scan": "5439",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2000-s455.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2000",
+      "scan": "455",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2033-s488.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2033",
+      "scan": "488",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2115-s570.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2115",
+      "scan": "570",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1684-s874.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1684",
+      "scan": "874",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3910-s5446.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3910",
+      "scan": "5446",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2049-s504.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2049",
+      "scan": "504",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1805-s260.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1805",
+      "scan": "260",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1730-s1022.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1730",
+      "scan": "1022",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1716-s987.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1716",
+      "scan": "987",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2197-s652.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2197",
+      "scan": "652",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2213-s668.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2213",
+      "scan": "668",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p780-s215.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "780",
+      "scan": "215",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2109-s564.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2109",
+      "scan": "564",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2627-s137.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2627",
+      "scan": "137",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p750-s185.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "750",
+      "scan": "185",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2082-s537.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2082",
+      "scan": "537",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2216-s671.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2216",
+      "scan": "671",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3717-s5347.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3717",
+      "scan": "5347",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1915-s370.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1915",
+      "scan": "370",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2192-s647.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2192",
+      "scan": "647",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1671-s793.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1671",
+      "scan": "793",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1821-s276.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1821",
+      "scan": "276",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3847-s5359.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3847",
+      "scan": "5359",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2259-s714.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2259",
+      "scan": "714",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1882-s337.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1882",
+      "scan": "337",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1728-s1016.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1728",
+      "scan": "1016",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2657-s167.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2657",
+      "scan": "167",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p791-s226.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "791",
+      "scan": "226",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1834-s289.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1834",
+      "scan": "289",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2124-s579.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2124",
+      "scan": "579",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3913-s5455.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "3913",
+      "scan": "5455",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2023-s478.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2023",
+      "scan": "478",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1677-s824.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1677",
+      "scan": "824",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1926-s381.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1926",
+      "scan": "381",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1764-s1145.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1764",
+      "scan": "1145",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2088-s543.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2088",
+      "scan": "543",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2015-s470.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2015",
+      "scan": "470",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p752-s187.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "752",
+      "scan": "187",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2314-s769.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2314",
+      "scan": "769",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2027-s482.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "2027",
+      "scan": "482",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1853-s308.npy",
+      "label": 0,
+      "cls": "Normal",
+      "pid": "1853",
+      "scan": "308",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1399-s3859.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1399",
+      "scan": "3859",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1795-s3596.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1795",
+      "scan": "3596",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1379-s3812.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1379",
+      "scan": "3812",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1771-s3518.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1771",
+      "scan": "3518",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1781-s3569.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1781",
+      "scan": "3569",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3830-s5774.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3830",
+      "scan": "5774",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1443-s3957.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1443",
+      "scan": "3957",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1515-s4131.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1515",
+      "scan": "4131",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2434-s2898.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "2434",
+      "scan": "2898",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1442-s3954.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1442",
+      "scan": "3954",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1393-s3846.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1393",
+      "scan": "3846",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p691-s3053.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "691",
+      "scan": "3053",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1503-s4106.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1503",
+      "scan": "4106",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1533-s4174.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1533",
+      "scan": "4174",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1475-s4031.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1475",
+      "scan": "4031",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1456-s3988.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1456",
+      "scan": "3988",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1453-s3980.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1453",
+      "scan": "3980",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1500-s4099.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1500",
+      "scan": "4099",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p737-s3099.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "737",
+      "scan": "3099",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1130-s3348.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1130",
+      "scan": "3348",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p607-s2969.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "607",
+      "scan": "2969",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3805-s5749.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3805",
+      "scan": "5749",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p4042-s5591.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "4042",
+      "scan": "5591",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p4-s3505.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "4",
+      "scan": "3505",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1642-s4330.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1642",
+      "scan": "4330",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p588-s2950.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "588",
+      "scan": "2950",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1548-s4213.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1548",
+      "scan": "4213",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1537-s4183.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1537",
+      "scan": "4183",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1320-s3677.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1320",
+      "scan": "3677",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1322-s3680.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1322",
+      "scan": "3680",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1330-s3698.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1330",
+      "scan": "3698",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1568-s4256.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1568",
+      "scan": "4256",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1139-s3357.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1139",
+      "scan": "3357",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1417-s3899.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1417",
+      "scan": "3899",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3648-s5540.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3648",
+      "scan": "5540",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1172-s3390.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1172",
+      "scan": "3390",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1174-s3392.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1174",
+      "scan": "3392",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1402-s3865.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1402",
+      "scan": "3865",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1133-s3351.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1133",
+      "scan": "3351",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1333-s3706.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1333",
+      "scan": "3706",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1234-s3452.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1234",
+      "scan": "3452",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2764-s3295.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "2764",
+      "scan": "3295",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1552-s4222.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1552",
+      "scan": "4222",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p623-s2985.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "623",
+      "scan": "2985",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p4014-s5563.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "4014",
+      "scan": "5563",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1303-s3620.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1303",
+      "scan": "3620",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1398-s3857.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1398",
+      "scan": "3857",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1645-s4333.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1645",
+      "scan": "4333",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1337-s3714.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1337",
+      "scan": "3714",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1376-s3807.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1376",
+      "scan": "3807",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p9-s3150.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "9",
+      "scan": "3150",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p593-s2955.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "593",
+      "scan": "2955",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1600-s4288.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1600",
+      "scan": "4288",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1519-s4141.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1519",
+      "scan": "4141",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1492-s4078.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1492",
+      "scan": "4078",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3643-s5602.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3643",
+      "scan": "5602",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1074-s3117.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1074",
+      "scan": "3117",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1782-s3584.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1782",
+      "scan": "3584",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1205-s3423.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1205",
+      "scan": "3423",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1406-s3874.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1406",
+      "scan": "3874",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1303-s3628.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1303",
+      "scan": "3628",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1141-s3359.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1141",
+      "scan": "3359",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1365-s3781.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1365",
+      "scan": "3781",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2774-s3305.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "2774",
+      "scan": "3305",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1484-s4055.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1484",
+      "scan": "4055",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p640-s3002.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "640",
+      "scan": "3002",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1079-s3124.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1079",
+      "scan": "3124",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1511-s4124.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1511",
+      "scan": "4124",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p619-s2981.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "619",
+      "scan": "2981",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p4018-s5567.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "4018",
+      "scan": "5567",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1482-s4049.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1482",
+      "scan": "4049",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3722-s5656.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3722",
+      "scan": "5656",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1436-s3940.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1436",
+      "scan": "3940",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3719-s5651.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3719",
+      "scan": "5651",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1408-s3878.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1408",
+      "scan": "3878",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1440-s3949.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1440",
+      "scan": "3949",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1602-s4290.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1602",
+      "scan": "4290",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1463-s4006.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1463",
+      "scan": "4006",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1538-s4186.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1538",
+      "scan": "4186",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1178-s3396.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1178",
+      "scan": "3396",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1423-s3911.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1423",
+      "scan": "3911",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1113-s3331.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1113",
+      "scan": "3331",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1150-s3368.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1150",
+      "scan": "3368",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3939-s5547.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3939",
+      "scan": "5547",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1303-s3629.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1303",
+      "scan": "3629",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1561-s4242.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1561",
+      "scan": "4242",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1328-s3693.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1328",
+      "scan": "3693",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p731-s3093.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "731",
+      "scan": "3093",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3764-s5708.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3764",
+      "scan": "5708",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1371-s3794.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1371",
+      "scan": "3794",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1458-s3993.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1458",
+      "scan": "3993",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1330-s3699.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1330",
+      "scan": "3699",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2775-s3306.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "2775",
+      "scan": "3306",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1402-s3866.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1402",
+      "scan": "3866",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1145-s3363.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1145",
+      "scan": "3363",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p13-s3170.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "13",
+      "scan": "3170",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3919-s5546.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3919",
+      "scan": "5546",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3804-s5748.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3804",
+      "scan": "5748",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1148-s3366.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1148",
+      "scan": "3366",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1396-s3853.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1396",
+      "scan": "3853",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1514-s4130.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1514",
+      "scan": "4130",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1381-s3815.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1381",
+      "scan": "3815",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3645-s5605.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3645",
+      "scan": "5605",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1304-s3632.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1304",
+      "scan": "3632",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1394-s3848.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1394",
+      "scan": "3848",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1440-s3948.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1440",
+      "scan": "3948",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1507-s4114.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1507",
+      "scan": "4114",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1474-s4029.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1474",
+      "scan": "4029",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p633-s2995.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "633",
+      "scan": "2995",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1480-s4042.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1480",
+      "scan": "4042",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1473-s4026.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1473",
+      "scan": "4026",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1424-s3914.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1424",
+      "scan": "3914",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3809-s5753.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "3809",
+      "scan": "5753",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p597-s2959.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "597",
+      "scan": "2959",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p589-s2951.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "589",
+      "scan": "2951",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1415-s3894.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1415",
+      "scan": "3894",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p600-s2962.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "600",
+      "scan": "2962",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1354-s3752.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1354",
+      "scan": "3752",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1095-s3313.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1095",
+      "scan": "3313",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1520-s4145.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1520",
+      "scan": "4145",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1-s3143.npy",
+      "label": 1,
+      "cls": "CP",
+      "pid": "1",
+      "scan": "3143",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p159-s1463.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "159",
+      "scan": "1463",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2460-s2684.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2460",
+      "scan": "2684",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p429-s2012.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "429",
+      "scan": "2012",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p495-s2146.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "495",
+      "scan": "2146",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p547-s2251.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "547",
+      "scan": "2251",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p537-s2231.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "537",
+      "scan": "2231",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p160-s1464.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "160",
+      "scan": "1464",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1279-s2720.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1279",
+      "scan": "2720",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p102-s1341.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "102",
+      "scan": "1341",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p958-s2501.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "958",
+      "scan": "2501",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p424-s2002.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "424",
+      "scan": "2002",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p91-s1319.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "91",
+      "scan": "1319",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p377-s1907.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "377",
+      "scan": "1907",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p320-s1788.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "320",
+      "scan": "1788",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p531-s2221.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "531",
+      "scan": "2221",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p492-s2140.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "492",
+      "scan": "2140",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p200-s1544.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "200",
+      "scan": "1544",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p315-s1777.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "315",
+      "scan": "1777",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p439-s2033.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "439",
+      "scan": "2033",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p417-s1988.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "417",
+      "scan": "1988",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1043-s2615.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1043",
+      "scan": "2615",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1062-s2639.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1062",
+      "scan": "2639",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p562-s2283.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "562",
+      "scan": "2283",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p881-s2416.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "881",
+      "scan": "2416",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p260-s1667.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "260",
+      "scan": "1667",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p381-s1914.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "381",
+      "scan": "1914",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p536-s2229.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "536",
+      "scan": "2229",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p514-s2185.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "514",
+      "scan": "2185",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3952-s5505.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3952",
+      "scan": "5505",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1001-s2559.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1001",
+      "scan": "2559",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1051-s2625.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1051",
+      "scan": "2625",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p47-s1227.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "47",
+      "scan": "1227",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p374-s1900.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "374",
+      "scan": "1900",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p429-s2011.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "429",
+      "scan": "2011",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p840-s2355.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "840",
+      "scan": "2355",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p455-s2064.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "455",
+      "scan": "2064",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p346-s1844.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "346",
+      "scan": "1844",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p165-s1474.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "165",
+      "scan": "1474",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p498-s2152.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "498",
+      "scan": "2152",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p194-s1533.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "194",
+      "scan": "1533",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p471-s2098.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "471",
+      "scan": "2098",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p333-s1815.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "333",
+      "scan": "1815",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p220-s1585.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "220",
+      "scan": "1585",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p57-s1247.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "57",
+      "scan": "1247",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p134-s1413.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "134",
+      "scan": "1413",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p154-s1453.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "154",
+      "scan": "1453",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p519-s2194.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "519",
+      "scan": "2194",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p359-s1869.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "359",
+      "scan": "1869",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p163-s1471.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "163",
+      "scan": "1471",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p906-s2448.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "906",
+      "scan": "2448",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1291-s2732.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1291",
+      "scan": "2732",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p482-s2120.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "482",
+      "scan": "2120",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p498-s2153.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "498",
+      "scan": "2153",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p283-s1712.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "283",
+      "scan": "1712",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p224-s1592.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "224",
+      "scan": "1592",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p235-s1616.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "235",
+      "scan": "1616",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p404-s1958.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "404",
+      "scan": "1958",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p834-s2348.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "834",
+      "scan": "2348",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p48-s1230.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "48",
+      "scan": "1230",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p939-s2482.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "939",
+      "scan": "2482",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1010-s2572.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1010",
+      "scan": "2572",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p172-s1488.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "172",
+      "scan": "1488",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2679-s2650.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2679",
+      "scan": "2650",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p922-s2464.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "922",
+      "scan": "2464",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p215-s1575.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "215",
+      "scan": "1575",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p211-s1566.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "211",
+      "scan": "1566",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p139-s1422.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "139",
+      "scan": "1422",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1031-s2601.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1031",
+      "scan": "2601",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2698-s2664.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2698",
+      "scan": "2664",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p284-s1713.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "284",
+      "scan": "1713",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p552-s2262.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "552",
+      "scan": "2262",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p520-s2197.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "520",
+      "scan": "2197",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2691-s2658.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2691",
+      "scan": "2658",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p178-s1501.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "178",
+      "scan": "1501",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p822-s2333.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "822",
+      "scan": "2333",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p467-s2089.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "467",
+      "scan": "2089",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p426-s2006.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "426",
+      "scan": "2006",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p217-s1579.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "217",
+      "scan": "1579",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2674-s2693.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2674",
+      "scan": "2693",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p526-s2209.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "526",
+      "scan": "2209",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3965-s5506.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3965",
+      "scan": "5506",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p575-s2308.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "575",
+      "scan": "2308",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p125-s1392.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "125",
+      "scan": "1392",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p233-s1610.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "233",
+      "scan": "1610",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3962-s5473.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3962",
+      "scan": "5473",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p915-s2457.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "915",
+      "scan": "2457",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p873-s2405.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "873",
+      "scan": "2405",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p24-s1179.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "24",
+      "scan": "1179",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2701-s2667.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2701",
+      "scan": "2667",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p383-s1919.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "383",
+      "scan": "1919",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p18-s1169.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "18",
+      "scan": "1169",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p198-s1541.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "198",
+      "scan": "1541",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p262-s1671.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "262",
+      "scan": "1671",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p188-s1521.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "188",
+      "scan": "1521",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p152-s1448.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "152",
+      "scan": "1448",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p855-s2375.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "855",
+      "scan": "2375",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1300-s2741.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1300",
+      "scan": "2741",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3981-s5488.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3981",
+      "scan": "5488",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p301-s1748.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "301",
+      "scan": "1748",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p529-s2215.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "529",
+      "scan": "2215",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p885-s2423.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "885",
+      "scan": "2423",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3980-s5487.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3980",
+      "scan": "5487",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1294-s2735.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1294",
+      "scan": "2735",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p324-s1796.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "324",
+      "scan": "1796",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p486-s2127.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "486",
+      "scan": "2127",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p133-s1410.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "133",
+      "scan": "1410",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3951-s5465.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3951",
+      "scan": "5465",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p1015-s2579.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "1015",
+      "scan": "2579",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p449-s2053.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "449",
+      "scan": "2053",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p153-s1451.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "153",
+      "scan": "1451",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p451-s2057.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "451",
+      "scan": "2057",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p984-s2530.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "984",
+      "scan": "2530",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p544-s2246.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "544",
+      "scan": "2246",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p65-s1264.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "65",
+      "scan": "1264",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p403-s1955.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "403",
+      "scan": "1955",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p18-s1168.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "18",
+      "scan": "1168",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p254-s1654.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "254",
+      "scan": "1654",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3990-s5514.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3990",
+      "scan": "5514",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p2677-s2695.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "2677",
+      "scan": "2695",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p499-s2154.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "499",
+      "scan": "2154",
+      "modality": "ct"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/finetune/data/ccii3_256/p3959-s5472.npy",
+      "label": 2,
+      "cls": "NCP",
+      "pid": "3959",
+      "scan": "5472",
+      "modality": "ct"
+    }
+  ]
+}

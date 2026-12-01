@@ -1,0 +1,52 @@
+{
+  "num_classes": 2,
+  "name": "msd_lung",
+  "target_spacing": [
+    0.78125,
+    0.78125,
+    1.2448979616165161
+  ],
+  "patch_size": [
+    128,
+    128,
+    128
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/imagesTr/lung_044.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/labelsTr/lung_044.nii.gz",
+      "modality": "ct",
+      "scan": "lung_044"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/imagesTr/lung_055.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/labelsTr/lung_055.nii.gz",
+      "modality": "ct",
+      "scan": "lung_055"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/imagesTr/lung_029.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/labelsTr/lung_029.nii.gz",
+      "modality": "ct",
+      "scan": "lung_029"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/imagesTr/lung_038.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/labelsTr/lung_038.nii.gz",
+      "modality": "ct",
+      "scan": "lung_038"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/imagesTr/lung_014.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/labelsTr/lung_014.nii.gz",
+      "modality": "ct",
+      "scan": "lung_014"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/imagesTr/lung_028.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task06_Lung/labelsTr/lung_028.nii.gz",
+      "modality": "ct",
+      "scan": "lung_028"
+    }
+  ]
+}

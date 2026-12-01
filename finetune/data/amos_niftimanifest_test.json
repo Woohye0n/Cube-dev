@@ -1,0 +1,616 @@
+{
+  "num_classes": 16,
+  "name": "amos",
+  "target_spacing": [
+    0.7801485061645508,
+    0.7801485061645508,
+    5.0
+  ],
+  "patch_size": [
+    128,
+    128,
+    96
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0572.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0572.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0572.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0255.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0255.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0255.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0106.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0106.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0106.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0550.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0550.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0550.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0144.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0144.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0144.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0174.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0174.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0174.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0409.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0409.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0409.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0598.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0598.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0598.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0309.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0309.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0309.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0333.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0333.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0333.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0140.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0140.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0140.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0029.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0029.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0029.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0342.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0342.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0342.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0280.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0280.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0280.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0117.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0117.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0117.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0200.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0200.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0200.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0399.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0399.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0399.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0233.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0233.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0233.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0244.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0244.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0244.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0238.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0238.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0238.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0377.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0377.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0377.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0040.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0040.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0040.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0323.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0323.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0323.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0287.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0287.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0287.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0136.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0136.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0136.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0313.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0313.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0313.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0549.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0549.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0549.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0334.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0334.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0334.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0056.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0056.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0056.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0150.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0150.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0150.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0562.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0562.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0562.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0576.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0576.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0576.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0373.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0373.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0373.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0090.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0090.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0090.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0202.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0202.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0202.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0546.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0546.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0546.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0561.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0561.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0561.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0559.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0559.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0559.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0318.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0318.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0318.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0203.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0203.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0203.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0575.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0575.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0575.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0206.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0206.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0206.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0328.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0328.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0328.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0032.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0032.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0032.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0346.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0346.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0346.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0013.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0013.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0013.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0304.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0304.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0304.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0311.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0311.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0311.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0352.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0352.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0352.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0545.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0545.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0545.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0563.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0563.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0563.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0207.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0207.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0207.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0365.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0365.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0365.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0167.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0167.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0167.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0284.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0284.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0284.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0258.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0258.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0258.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0385.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0385.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0385.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0123.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0123.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0123.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0573.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0573.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0573.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0356.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0356.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0356.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0085.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0085.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0085.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0223.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0223.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0223.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0283.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0283.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0283.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0051.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0051.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0051.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0286.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0286.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0286.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0157.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0157.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0157.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0364.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0364.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0364.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0087.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0087.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0087.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0208.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0208.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0208.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0544.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0544.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0544.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0293.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0293.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0293.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0176.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0176.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0176.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0155.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0155.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0155.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0278.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0278.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0278.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0316.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0316.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0316.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0552.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0552.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0552.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0581.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0581.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0581.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0250.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0250.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0250.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0228.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0228.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0228.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0034.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0034.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0034.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0556.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0556.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0556.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0061.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0061.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0061.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0547.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0547.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0547.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0204.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0204.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0204.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0120.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0120.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0120.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0108.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0108.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0108.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0189.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0189.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0189.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0289.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0289.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0289.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0219.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0219.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0219.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0063.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0063.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0063.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0247.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0247.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0247.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0553.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0553.nii.gz",
+      "modality": "mr",
+      "scan": "amos_0553.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0073.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0073.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0073.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0070.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0070.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0070.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0292.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0292.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0292.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0191.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0191.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0191.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0397.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0397.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0397.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0290.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0290.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0290.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0325.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0325.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0325.nii"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/imagesVa/amos_0041.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/Amos2022/labelsVa/amos_0041.nii.gz",
+      "modality": "ct",
+      "scan": "amos_0041.nii"
+    }
+  ]
+}

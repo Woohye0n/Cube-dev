@@ -1,0 +1,172 @@
+{
+  "num_classes": 3,
+  "name": "msd_hippocampus",
+  "target_spacing": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "patch_size": [
+    32,
+    64,
+    32
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_101.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_101.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_101"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_331.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_331.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_331"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_265.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_265.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_265"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_353.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_353.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_353"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_143.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_143.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_143"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_149.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_149.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_149"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_263.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_263.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_263"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_088.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_088.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_088"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_164.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_164.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_164"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_077.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_077.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_077"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_157.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_157.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_157"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_269.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_269.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_269"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_352.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_352.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_352"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_251.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_251.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_251"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_148.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_148.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_148"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_114.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_114.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_114"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_181.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_181.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_181"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_193.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_193.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_193"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_217.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_217.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_217"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_387.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_387.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_387"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_232.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_232.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_232"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_014.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_014.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_014"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_361.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_361.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_361"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_297.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_297.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_297"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_163.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_163.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_163"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/imagesTr/hippocampus_376.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task04_Hippocampus/labelsTr/hippocampus_376.nii.gz",
+      "modality": "mr",
+      "scan": "hippocampus_376"
+    }
+  ]
+}

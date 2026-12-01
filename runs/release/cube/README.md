@@ -1,0 +1,3 @@
+# Cube
+
+Cube is a 3D CT and MRI image encoder (a Primus-M vision transformer, 144.1M parameters) pretrained on CT and MRI volumes with a degradation-robust I-JEPA objective: the context encoder sees synthetically degraded scans (CT low dose, metal, motion and thick slices; MRI motion, B0 and B1 inhomogeneity, Gibbs ringing and thick slices) and predicts the target encoder's embeddings of the clean volume. This repository holds the EMA target encoder (`cube_encoder.safetensors`, fp32): it takes a single-channel volume in RAS+ orientation at 2 mm isotropic spacing with intensities scaled to [0, 1] (`preprocess.py`) and returns one 864-dimensional token per 8 x 8 x 8 voxel patch.

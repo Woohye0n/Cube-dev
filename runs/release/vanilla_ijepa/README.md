@@ -1,0 +1,3 @@
+# Vanilla-I-JEPA
+
+Vanilla-I-JEPA is a 3D CT and MRI image encoder with the architecture of Cube (a Primus-M vision transformer, 144.1M parameters), pretrained with the plain I-JEPA objective on clean CT and MRI volumes: unlike Cube's, its context encoder sees the same clean scan as the target encoder, without degradation synthesis. This repository holds the EMA target encoder (`vanilla_ijepa_encoder.safetensors`, fp32): it takes a single-channel volume in RAS+ orientation at 2 mm isotropic spacing with intensities scaled to [0, 1] (`preprocess.py`) and returns one 864-dimensional token per 8 x 8 x 8 voxel patch.

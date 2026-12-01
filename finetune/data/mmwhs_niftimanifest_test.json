@@ -1,0 +1,59 @@
+{
+  "num_classes": 8,
+  "name": "mmwhs",
+  "target_spacing": [
+    0.6835939884185791,
+    0.6835939884185791,
+    0.762499988079071
+  ],
+  "patch_size": [
+    128,
+    128,
+    128
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/ct_train/images/ct_train_1016_image.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/ct_train/labels/ct_train_1016_label.nii.gz",
+      "modality": "ct",
+      "scan": "ct_1016"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/ct_train/images/ct_train_1010_image.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/ct_train/labels/ct_train_1010_label.nii.gz",
+      "modality": "ct",
+      "scan": "ct_1010"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/mr_train/images/mr_train_1019_image.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/mr_train/labels/mr_train_1019_label.nii.gz",
+      "modality": "mr",
+      "scan": "mr_1019"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/mr_train/images/mr_train_1009_image.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/VoCo_Downstream/MM-WHS/mr_train/labels/mr_train_1009_label.nii.gz",
+      "modality": "mr",
+      "scan": "mr_1009"
+    }
+  ],
+  "label_remap": {
+    "0": 0,
+    "205": 1,
+    "420": 2,
+    "500": 3,
+    "550": 4,
+    "600": 5,
+    "820": 6,
+    "850": 7
+  },
+  "class_names": [
+    "myocardium_lv",
+    "left_atrium",
+    "left_ventricle",
+    "right_atrium",
+    "right_ventricle",
+    "ascending_aorta",
+    "pulmonary_artery"
+  ]
+}

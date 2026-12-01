@@ -1,0 +1,28 @@
+{
+  "num_classes": 2,
+  "name": "msd_heart",
+  "target_spacing": [
+    1.25,
+    1.25,
+    1.3700000047683716
+  ],
+  "patch_size": [
+    128,
+    128,
+    128
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task02_Heart/imagesTr/la_022.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task02_Heart/labelsTr/la_022.nii.gz",
+      "modality": "mr",
+      "scan": "la_022"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task02_Heart/imagesTr/la_014.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task02_Heart/labelsTr/la_014.nii.gz",
+      "modality": "mr",
+      "scan": "la_014"
+    }
+  ]
+}

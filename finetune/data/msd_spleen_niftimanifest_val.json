@@ -1,0 +1,40 @@
+{
+  "num_classes": 2,
+  "name": "msd_spleen",
+  "target_spacing": [
+    0.8046879768371582,
+    0.8046879768371582,
+    5.0
+  ],
+  "patch_size": [
+    128,
+    128,
+    96
+  ],
+  "records": [
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_16.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_16.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_16"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_63.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_63.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_63"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_28.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_28.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_28"
+    },
+    {
+      "image": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/imagesTr/spleen_17.nii.gz",
+      "label": "/home/jovyan/data-1/woohyeon/Cube-repro/datasets/downstream_tasks/MSD/Task09_Spleen/labelsTr/spleen_17.nii.gz",
+      "modality": "ct",
+      "scan": "spleen_17"
+    }
+  ]
+}
